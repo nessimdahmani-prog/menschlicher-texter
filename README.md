@@ -23,6 +23,11 @@ RWU-Moodle-Connector voraus und bringt drei Skills mit:
 - `abgabe-check`: Hausarbeiten und Referate gegen die Vorgaben des Kurses prüfen (Format, Umfang, Quellen, Sprache)
 - `formelsammlung`: Formelsammlungen und Lernzettel aus den Kursunterlagen, Formeln mit Einheiten und Gültigkeitsbereich
 - `karteikarten`: Karteikarten aus den Kursunterlagen, Abfrage im Chat, Anki-Export und Lernplan bis zur Klausur
+- `rechenweg`: eigene Rechnung (auch als Foto) prüfen und die erste Fehlerstelle finden
+- `vorlesung`: Folien, Skript oder Mitschrift als Lernzettel
+- `hausarbeit`: Gliederung, kostenlose Quellen, Zitieren, Zeitplan
+- `referat`: Aufbau, Folien, Sprechernotizen, Probedurchlauf
+- `english-coach`: Englisch korrigieren mit Erklärung und üben
 
     /plugin install rwu-studium@menschlicher-texter
 
