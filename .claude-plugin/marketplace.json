@@ -13,8 +13,8 @@
     {
       "name": "rwu-studium",
       "source": "./plugins/rwu-studium",
-      "description": "Studienbegleiter für die RWU mit dem Moodle-Connector: Wochenüberblick, Klausurtraining aus den Kursunterlagen, Abgabe-Check für Hausarbeiten und Referate. Plus Formelsammlungen und Lernzettel.",
-      "version": "0.2.0"
+      "description": "Studienbegleiter für die RWU mit dem Moodle-Connector: Wochenüberblick, Klausurtraining aus den Kursunterlagen, Abgabe-Check für Hausarbeiten und Referate. Plus Formelsammlungen und Lernzettel. Karteikarten mit Anki-Export und Lernplan.",
+      "version": "0.3.0"
     },
     {
       "name": "auto-suche",
