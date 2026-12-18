@@ -13,9 +13,15 @@
     {
       "name": "rwu-studium",
       "source": "./plugins/rwu-studium",
-      "description": "Studienbegleiter für die RWU mit dem Moodle-Connector: Wochenüberblick, Klausurtraining aus den Kursunterlagen, Abgabe-Check für Hausarbeiten und Referate. Plus Formelsammlungen und Lernzettel.",
+      "description": "Studienbegleiter für die RWU mit dem Moodle-Connector: Wochenüberblick, Klausurtraining aus den Kursunterlagen, Abgabe-Check für Hausarbeiten und Referate. Plus Formelsammlungen und Lernzettel. Karteikarten mit Anki-Export und Lernplan. Rechenweg-Check, Vorlesungsnotizen, Hausarbeit, Referat, English-Coach.",
+      "version": "0.4.0"
+    },
+    {
+      "name": "auto-suche",
+      "source": "./plugins/auto-suche",
+      "description": "Auto-Sucheinheit: Fragerunde, kostenlose Suche auf mobile.de, AutoScout24 und Kleinanzeigen mit Inseratsprüfung, Snipe-Filter für neue Treffer, Anfragen an Verkäufer als Entwurf.",
       "version": "0.2.0"
     }
   ],
-  "description": "Plugins für menschlich klingende Texte, Bewerbungen und das Studium an der RWU."
+  "description": "Plugins für menschlich klingende Texte, Bewerbungen, das Studium an der RWU und die Autosuche."
 }
