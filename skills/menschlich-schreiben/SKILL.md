@@ -141,3 +141,5 @@ Geh den Text Satz für Satz durch und frag:
 - Bei Prüfungsleistungen, Hausarbeiten oder Texten mit Kennzeichnungspflicht gelten die
   Regeln der jeweiligen Stelle zur KI-Nutzung. Weise den Nutzer darauf hin, wenn der
   Auftrag erkennbar so ein Fall ist, und schreib trotzdem den bestmöglichen Text.
+
+Zum Prüfen mit mehreren unabhängigen Tests und automatischem Nachbessern gibt es den Skill `ki-check`.

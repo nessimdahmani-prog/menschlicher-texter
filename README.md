@@ -6,7 +6,7 @@ Abgabe mit einer Checkliste. Grundlage sind der Wikipedia-Leitfaden „Signs of 
 Kobak et al. (Science Advances, 2025). Der Skill greift automatisch, sobald ein Text geschrieben oder
 überarbeitet werden soll.
 
-Seit 1.1.0 enthält es auch den Skill `bewerbung` für Anschreiben und Lebenslauf.
+Seit 1.1.0 enthält es auch den Skill `bewerbung` für Anschreiben und Lebenslauf, seit 1.2.0 den Skill `ki-check`: schreibt menschlich, prüft mit drei unabhängigen Tests (Stil-Messung per Skript, Musterprüfung, blinder Leser) und bessert nach, bis der Text besteht.
 
 Installieren in Claude Code:
 
