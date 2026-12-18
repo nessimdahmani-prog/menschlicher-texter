@@ -24,3 +24,11 @@ RWU-Moodle-Connector voraus und bringt drei Skills mit:
 - `formelsammlung`: Formelsammlungen und Lernzettel aus den Kursunterlagen, Formeln mit Einheiten und Gültigkeitsbereich
 
     /plugin install rwu-studium@menschlicher-texter
+
+## Drittes Plugin: auto-suche
+
+Sucht Autos nach deinen Kriterien auf mobile.de, AutoScout24 und Kleinanzeigen, öffnet und prüft die
+Inserate (Preis gegen Markt, Historie, Modellschwächen, Betrugsmerkmale, laufende Kosten) und gibt eine
+Rangliste mit Fragen an den Verkäufer. Nutzt nur kostenlose Wege, am besten mit Claude in Chrome.
+
+    /plugin install auto-suche@menschlicher-texter

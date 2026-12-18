@@ -1,0 +1,7 @@
+{
+  "name": "auto-suche",
+  "version": "0.1.0",
+  "description": "Kostenlose Gebrauchtwagensuche nach eigenen Kriterien auf mobile.de, AutoScout24 und Kleinanzeigen: Inserate öffnen, prüfen, Marktpreis und Schwachstellen checken, Kosten rechnen und eine Rangliste mit Fragen an den Verkäufer liefern.",
+  "author": {"name": "nessimdahmani-prog"},
+  "license": "MIT"
+}

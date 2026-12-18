@@ -9,6 +9,7 @@
   },
   "enabledPlugins": {
     "menschlicher-texter@menschlicher-texter": true,
-    "rwu-studium@menschlicher-texter": true
+    "rwu-studium@menschlicher-texter": true,
+    "auto-suche@menschlicher-texter": true
   }
 }

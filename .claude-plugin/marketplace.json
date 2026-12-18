@@ -15,7 +15,13 @@
       "source": "./plugins/rwu-studium",
       "description": "Studienbegleiter für die RWU mit dem Moodle-Connector: Wochenüberblick, Klausurtraining aus den Kursunterlagen, Abgabe-Check für Hausarbeiten und Referate. Plus Formelsammlungen und Lernzettel.",
       "version": "0.2.0"
+    },
+    {
+      "name": "auto-suche",
+      "source": "./plugins/auto-suche",
+      "description": "Kostenlose Autosuche auf mobile.de, AutoScout24 und Kleinanzeigen: Inserate öffnen, prüfen und bewerten.",
+      "version": "0.1.0"
     }
   ],
-  "description": "Plugins für menschlich klingende Texte, Bewerbungen und das Studium an der RWU."
+  "description": "Plugins für menschlich klingende Texte, Bewerbungen, das Studium an der RWU und die Autosuche."
 }
