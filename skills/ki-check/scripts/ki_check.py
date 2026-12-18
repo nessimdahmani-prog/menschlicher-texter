@@ -181,7 +181,7 @@ def analyse(text):
     }
 
     # 9b Doppelpunkt-Überleitungen („Der Haken:“, „Das Problem:“, „The catch:“)
-    labels = len(re.findall(r"(?:^|[.!?]\s+)(?:der|die|das|the|mein|my)?\s?[A-ZÄÖÜa-zäöü]+(?: [a-zäöü]+)?:\s+[A-ZÄÖÜ]", text))
+    labels = len(re.findall(r"(?:^|[.!?]\s+)(?:\w+ ){0,2}\w+:\s+[A-ZÄÖÜ]", text, re.M))
     checks["doppelpunkt_ueberleitung"] = {
         "wert": labels,
         "risiko": clamp(labels * per_k / 8),
