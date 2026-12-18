@@ -6,6 +6,8 @@ Abgabe mit einer Checkliste. Grundlage sind der Wikipedia-Leitfaden „Signs of 
 Kobak et al. (Science Advances, 2025). Der Skill greift automatisch, sobald ein Text geschrieben oder
 überarbeitet werden soll.
 
+Seit 1.1.0 enthält es auch den Skill `bewerbung` für Anschreiben und Lebenslauf.
+
 Installieren in Claude Code:
 
     /plugin marketplace add nessimdahmani-prog/menschlicher-texter
@@ -19,5 +21,6 @@ RWU-Moodle-Connector voraus und bringt drei Skills mit:
 - `studien-ueberblick`: offene Aufgaben, Fristen, Termine und neue Ankündigungen aus Moodle
 - `klausur-training`: Übungsaufgaben und Probeklausuren aus den eigenen Kursunterlagen, mit gestuften Hinweisen statt fertiger Lösungen
 - `abgabe-check`: Hausarbeiten und Referate gegen die Vorgaben des Kurses prüfen (Format, Umfang, Quellen, Sprache)
+- `formelsammlung`: Formelsammlungen und Lernzettel aus den Kursunterlagen, Formeln mit Einheiten und Gültigkeitsbereich
 
     /plugin install rwu-studium@menschlicher-texter

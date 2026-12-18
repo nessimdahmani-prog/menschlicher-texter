@@ -8,13 +8,14 @@
       "name": "menschlicher-texter",
       "source": "./",
       "description": "Schreibt und überarbeitet Texte so, dass sie menschlich klingen und typische KI-Merkmale vermeiden.",
-      "version": "1.0.1"
+      "version": "1.1.0"
     },
     {
       "name": "rwu-studium",
       "source": "./plugins/rwu-studium",
-      "description": "Studienbegleiter für die RWU mit dem Moodle-Connector: Wochenüberblick, Klausurtraining aus den Kursunterlagen, Abgabe-Check für Hausarbeiten und Referate.",
-      "version": "0.1.0"
+      "description": "Studienbegleiter für die RWU mit dem Moodle-Connector: Wochenüberblick, Klausurtraining aus den Kursunterlagen, Abgabe-Check für Hausarbeiten und Referate. Plus Formelsammlungen und Lernzettel.",
+      "version": "0.2.0"
     }
-  ]
+  ],
+  "description": "Plugins für menschlich klingende Texte, Bewerbungen und das Studium an der RWU."
 }
