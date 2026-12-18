@@ -1,0 +1,9 @@
+{
+  "name": "rwu-studium",
+  "version": "0.2.0",
+  "description": "Studienbegleiter für die RWU Hochschule Ravensburg-Weingarten auf Basis des Moodle-Connectors: Wochenüberblick mit Fristen, Klausurtraining aus den eigenen Kursunterlagen und ein Check für Hausarbeiten und Referate vor der Abgabe.",
+  "license": "MIT",
+  "author": {
+    "name": "nessimdahmani-prog"
+  }
+}
