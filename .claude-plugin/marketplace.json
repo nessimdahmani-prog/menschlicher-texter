@@ -9,6 +9,12 @@
       "source": "./",
       "description": "Schreibt und überarbeitet Texte so, dass sie menschlich klingen und typische KI-Merkmale vermeiden.",
       "version": "1.0.1"
+    },
+    {
+      "name": "rwu-studium",
+      "source": "./plugins/rwu-studium",
+      "description": "Studienbegleiter für die RWU mit dem Moodle-Connector: Wochenüberblick, Klausurtraining aus den Kursunterlagen, Abgabe-Check für Hausarbeiten und Referate.",
+      "version": "0.1.0"
     }
   ]
 }

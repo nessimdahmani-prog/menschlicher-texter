@@ -10,3 +10,14 @@ Installieren in Claude Code:
 
     /plugin marketplace add nessimdahmani-prog/menschlicher-texter
     /plugin install menschlicher-texter@menschlicher-texter
+
+## Zweites Plugin: rwu-studium
+
+Studienbegleiter für die RWU Hochschule Ravensburg-Weingarten. Setzt einen verbundenen
+RWU-Moodle-Connector voraus und bringt drei Skills mit:
+
+- `studien-ueberblick`: offene Aufgaben, Fristen, Termine und neue Ankündigungen aus Moodle
+- `klausur-training`: Übungsaufgaben und Probeklausuren aus den eigenen Kursunterlagen, mit gestuften Hinweisen statt fertiger Lösungen
+- `abgabe-check`: Hausarbeiten und Referate gegen die Vorgaben des Kurses prüfen (Format, Umfang, Quellen, Sprache)
+
+    /plugin install rwu-studium@menschlicher-texter
