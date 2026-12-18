@@ -5,5 +5,5 @@ Claude-Plugin, das Texte natürlich und menschlich schreibt und typische KI-Merk
 
 Installieren in Claude Code:
 
-    /plugin marketplace add <owner>/menschlicher-texter
+    /plugin marketplace add nessimdahmani-prog/menschlicher-texter
     /plugin install menschlicher-texter@menschlicher-texter
