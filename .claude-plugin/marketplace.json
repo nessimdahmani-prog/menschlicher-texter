@@ -1,0 +1,12 @@
+{
+  "name": "menschlicher-texter",
+  "owner": { "name": "menschlicher-texter" },
+  "plugins": [
+    {
+      "name": "menschlicher-texter",
+      "source": "./",
+      "description": "Schreibt und überarbeitet Texte so, dass sie menschlich klingen und typische KI-Merkmale vermeiden.",
+      "version": "1.0.0"
+    }
+  ]
+}

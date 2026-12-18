@@ -1,0 +1,5 @@
+{
+  "name": "menschlicher-texter",
+  "version": "1.0.0",
+  "description": "Schreibt und überarbeitet Texte so, dass sie menschlich klingen: vermeidet belegte KI-Merkmale (Wikipedia 'Signs of AI writing', Kobak et al. 2025) und prüft jeden Text vor der Abgabe."
+}
