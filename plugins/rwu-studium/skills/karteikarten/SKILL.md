@@ -35,6 +35,11 @@ geholt, sonst aus dem, was der Nutzer einfügt oder hochlädt.
 
 ## 4. Export (auf Wunsch)
 
+- **AnkiDecks-Connector** (falls verbunden): macht aus einer Vorlesungs-PDF oder
+  eingefügtem Text direkt eine .apkg-Datei mit Zitat und Seitenzahl pro Karte. Für
+  eine Datei vom Gerät `open_upload`, für Text oder YouTube-Link
+  `make_deck_from_text`. Fragt der Dienst nach Bezahlung, abbrechen und die
+  kostenlose CSV unten nehmen.
 - **Anki-CSV:** Datei mit zwei Spalten `Vorderseite;Rückseite` und Semikolon als
   Trennzeichen, UTF-8, Quelle in Klammern auf der Rückseite. Kurz erklären: In AnkiWeb
   (ankiweb.net, kostenlos) oder AnkiDroid über „Importieren“ laden, Trennzeichen

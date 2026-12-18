@@ -28,6 +28,9 @@ RWU-Moodle-Connector voraus und bringt drei Skills mit:
 - `hausarbeit`: Gliederung, kostenlose Quellen, Zitieren, Zeitplan
 - `referat`: Aufbau, Folien, Sprechernotizen, Probedurchlauf
 - `english-coach`: Englisch korrigieren mit Erklärung und üben
+- `laborprotokoll`: Messwerte auswerten, Messunsicherheit, Diagramme, Protokoll
+- `studi-finanzen`: Budget, BAföG, Nebenjob, Steuern (aktuelle Zahlen werden nachgeschlagen)
+- `uni-orga`: Mails an Profs und Prüfungsamt, Prüfungsan- und -abmeldung, Fristen
 
     /plugin install rwu-studium@menschlicher-texter
 
